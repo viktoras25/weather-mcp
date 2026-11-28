@@ -1,0 +1,7 @@
+{
+  "name": "weather-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"]
+  // Secret: wrangler secret put MCP_SECRET   (local dev: put MCP_SECRET=... in .dev.vars)
+}
